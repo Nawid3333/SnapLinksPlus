@@ -3,6 +3,8 @@ Unreleased
 * Fixed (Chrome, Edge): closing the tabs Snap Links opened leads back to the tab the links came from, as after a middle-click, not to the tab next to them (#531)
 * Fixed: links opened from the tab that was active when they started to open. After a switch to another tab or window while they waited ("Use a single queue for opening links"), they opened there, in its container. They open from the tab they were selected in now
 * Fixed: links, buttons, checkboxes and radio buttons inside web components (open shadow DOM) were not selected, eg: the search results of archive.org (#447)
+* Fixed: of normal checkboxes and ones a page builds itself (role="checkbox") in one selection, only the latter were toggled. Those follow the majority now too: all are checked, or all unchecked
+* Fixed: a selection of links without an address that a page builds itself (role="link") opened an empty tab. They are clicked now, when the selection holds no normal link
 
 v3.4.0 / 2027-01-01
 ===================
